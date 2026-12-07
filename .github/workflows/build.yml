@@ -16,6 +16,6 @@ jobs:
       meta-images: ${{ vars.DOCKERHUB_USERNAME }}/oussama-ai
     secrets:
       registry-auths: |
-        registry: docker.io
-        username: ${{ vars.DOCKERHUB_USERNAME }}
-        password: ${{ secrets.DOCKERHUB_TOKEN }}
+        - registry: docker.io
+          username: ${{ vars.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
